@@ -1,3 +1,5 @@
+package ObjectOrientedProgramming;
+
 public class HierarchicalInheritance {
     public static void main(String[] args) {
       Parent p1 = new Parent();
@@ -48,3 +50,4 @@ class Child2 extends Parent{
 class Child3 extends Parent{
   int height;
 }
+

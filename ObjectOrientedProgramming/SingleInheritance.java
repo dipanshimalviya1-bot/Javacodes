@@ -1,3 +1,5 @@
+package ObjectOrientedProgramming;
+
 public class SingleInheritance {
 
     public static void main(String[] args) {
@@ -8,7 +10,7 @@ public class SingleInheritance {
         p1.gender = "Male";
 
         Child c1 = new Child();
-        c1.name = "Abhi";
+        c1.name = "Ashu";
         c1.age = 25;
         c1.gender = "Male";
         c1.eyeColour = "Black";
@@ -27,3 +29,4 @@ class Parent {
 class Child extends Parent {
     String eyeColour;
 }
+

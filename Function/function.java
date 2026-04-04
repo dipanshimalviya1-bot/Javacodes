@@ -1,5 +1,9 @@
+package Function;
+
 public class function {
     public static void main(String[] args) {
+
+      // Pattern
       
       printSquarePattern(5);
 
@@ -28,6 +32,11 @@ public class function {
       printHalfDiamond(5);
       
       printDownTringlePattern(5);
+
+      printRow(5);
+      printCol(5);
+
+      // Loop
 
       printHello(5);
       print1ToN(10);
@@ -70,6 +79,9 @@ public class function {
       printRemoveZerosInDecimal(1002003);
       printAlternateDigitsPrime(12345);
     }
+
+    // Pattern
+
     public static void printSquarePattern(int n){
       for(int i=1; i<=n; i++){
         for(int j=1; j<=n; j++){
@@ -289,6 +301,25 @@ public class function {
         System.out.println();
       }
     }
+    public static void printRow(int n){   
+        for (int i = n; i >= 1; i--){
+            for (int j = 1; j <= i; j++){
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+    }    
+    public static void printCol(int n){
+        for (int i = 2; i <= n; i++){
+            for (int j = 1; j <= i; j++){
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+    }
+
+    // Loop
+
     public static void printHello(int n){
       for(int i=1; i<=n; i++){
         System.out.println("Hello");
@@ -571,3 +602,4 @@ public class function {
       System.out.println(sum);
     }
 }
+
